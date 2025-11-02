@@ -1,0 +1,127 @@
+// Подключение шрифтов
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Raleway:wght@400;700&family=Roboto:wght@300&display=swap');
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: $font-main;
+	background-color: $white;
+	color: $dark;
+	font-size: 16px;
+}
+
+a {
+	color: $white;
+	transition: color .2s ease-in;
+
+	&:hover {
+		color: $accent;
+	}
+}
+
+.container {
+	margin: 0px auto;
+	padding: 0px 15px;
+	max-width: 1140px;
+
+	&--small {
+		max-width: 840px;
+	}
+}
+
+.text-right {
+	text-align: right;
+}
+
+.visually-hidden {
+	height: 1px;
+	overflow: hidden;
+	width: 1px;
+
+	position: absolute;
+
+	clip: rect(1px 1px 1px 1px);
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+
+	white-space: nowrap;
+}
+
+.none {
+	display: none !important;
+}
+
+.title-1 {
+	display: inline-block;
+
+	font-size: 40px;
+	// font-family: $font-accent;
+	font-family: $font-main;
+	color: $dark;
+	font-weight: 700;
+
+	position: relative;
+
+	z-index: 3;
+
+	&::after {
+		content: "";
+		position: absolute;
+		left: 0;
+		bottom: 0;
+		width: 235px;
+		height: 12px;
+		transform: skew(-12deg) translateX(-3%) translateY(-30%);
+		background: $accent;
+		z-index: -1;
+	}
+
+	@include mediaTablet {
+		font-size: 34px;
+	}
+
+	@include mediaMobile {
+		font-size: 24px;
+	}
+}
+
+.title-2 {
+	display: inline-block;
+
+	font-size: 36px;
+	// font-family: $font-accent;
+	font-family: $font-main;
+	color: $dark;
+	font-weight: 700;
+
+	position: relative;
+
+	z-index: 3;
+
+	&::after {
+		content: "";
+		position: absolute;
+		left: 0;
+		bottom: 0;
+		width: 135px;
+		height: 12px;
+		transform: skew(-12deg) translateX(-8%) translateY(0);
+		background: $accent;
+		z-index: -1;
+	}
+
+	@include mediaTablet {
+		font-size: 28px;
+	}
+}
+
+.link-bold {
+	color: $accent;
+	font-weight: 700;
+}
+
+.no-scroll {
+	overflow-y: hidden;
+}

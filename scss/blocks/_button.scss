@@ -1,0 +1,12 @@
+.button {
+	display: block;
+	background-color: $accent;
+	height: 40px;
+	width: 120px;
+	font-size: 18px;
+	transition: .2s ease-in;
+
+	&:hover {
+		background-color: #fcd95d;
+	}
+}

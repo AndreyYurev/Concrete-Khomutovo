@@ -1,0 +1,41 @@
+table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 18px;
+
+	@include mediaTablet {
+		font-size: 14px;
+	}
+}
+
+thead {
+	border: 2px solid $white;
+}
+
+th {
+	background-color: $accent;
+	font-style: normal;
+	font-family: $font-main;
+}
+
+td {
+	background-color: $secondary;
+}
+
+th,
+td {
+	border-left: 5px solid $white;
+	border-bottom: 2px solid $white;
+	white-space: nowrap;
+	padding: 15px 8px;
+	text-align: center;
+	color: $dark;
+
+	@include mediaTablet {
+		padding: 10px 10px;
+	}
+
+	@include mediaMobile {
+		padding: 10px 5px;
+	}
+}

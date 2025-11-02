@@ -1,0 +1,141 @@
+.header {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+
+	padding-top: 30px;
+	padding-bottom: 74px;
+
+	min-height: 840px;
+	background: url('./../img/header/header-bg.jpg');
+
+	background-position: center;
+	background-size: cover;
+
+	@include mediaTablet {
+		min-height: unset;
+		row-gap: 50px;
+	}
+
+	&.header--inner {
+		padding-top: 63px;
+		min-height: 200px;
+		background: url('./../img/header/header-bg-small.jpg');
+	}
+}
+
+.header__top-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	color: $white;
+}
+
+.header__top-row--mobile {
+	position: fixed;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 100%;
+	z-index: 99;
+	background-color: $dark;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: center;
+	row-gap: 60px;
+
+	padding-top: 40px;
+	padding-bottom: 40px;
+
+	.header__nav {
+		display: block;
+	}
+
+	.nav__list {
+		flex-direction: column;
+		align-items: center;
+		row-gap: 30px;
+	}
+
+	.header__nav-button {
+		position: fixed;
+		top: 50px;
+		right: 15px;
+	}
+}
+
+.header__nav {
+	@include mediaTablet {
+		display: none;
+	}
+}
+
+.header__nav-button {
+	display: none;
+
+	@include mediaTablet {
+		display: block;
+	}
+}
+
+.header__title {
+	padding-bottom: 121px;
+	text-align: center;
+	color: $accent;
+	font-family: $font-main;
+	font-size: 60px;
+	font-weight: 700;
+	position: relative;
+
+	span {
+		font-size: 34px;
+
+		@include mediaTablet {
+			padding-top: 10px;
+			font-size: 22px;
+		}
+
+		@include mediaMobile {
+			padding-top: 10px;
+			font-size: 14px;
+
+		}
+	}
+
+	@include mediaTablet {
+		font-size: 40px;
+		padding-bottom: 100px;
+	}
+
+	@include mediaMobile {
+		font-size: 26px;
+	}
+}
+
+.header__title-icon {
+	position: absolute;
+	bottom: 0;
+	left: 50%;
+	transform: translateX(-50%);
+
+	width: 50px;
+
+	@include mediaTablet {
+		width: 40px;
+	}
+}
+
+.header__footer {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 30px;
+
+	@include mediaTablet {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		row-gap: 30px;
+	}
+}
